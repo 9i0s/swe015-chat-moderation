@@ -1,6 +1,7 @@
 # GuardChat: real-time moderation for Turkish game chat
 
 SWE015 Homework, **Use Case 4: Real-Time Chat Moderation**.
+Author: **Osama Elrammah**, student ID 2309116465.
 A chat interface in which every Turkish message is labelled **clean** or **offensive** with a confidence,
 flagged messages are masked, and a side panel logs the response time of every message against a
 **25 ms per-message budget on one CPU core**. You can switch live between the five models of the ladder,
